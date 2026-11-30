@@ -12,7 +12,7 @@ authors_display: "Wang, H., Liu, J., Li, X., Chen, G., and Tang, G.*"
 venue_short: "EAAI"
 cv_order: 2
 project_url: "/portfolio/2026-physics-guided-bearing-diagnosis"
-status_label: "Accepted"
+status_label: "Accepted for Publication"
 ---
 
 ## Research question

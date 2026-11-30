@@ -6,6 +6,7 @@ author_profile: true
 ---
 
 {% assign accepted = site.publications | where: 'category', 'accepted' %}
+{% assign published_only = site.publications | where: 'category', 'published' %}
 {% assign published = site.publications | where: 'category', 'published' | concat: accepted | sort: 'cv_order' %}
 {% assign submitted = site.publications | where: 'category', 'underreview' | sort: 'cv_order' %}
 {% assign working = site.publications | where: 'category', 'working' | sort: 'cv_order' %}
@@ -13,8 +14,8 @@ author_profile: true
 <section class="publication-intro">
   <p class="research-eyebrow">Research output</p>
   <p>Intelligent sensing, multimodal diagnosis, reliable robot programs, and learned manipulation.</p>
-  <div class="publication-summary"><a href="#published"><strong>{{ published.size }}</strong> Published &amp; Accepted</a><a href="#submitted"><strong>{{ submitted.size }}</strong> Submitted</a><a href="#working">Work in progress <span aria-hidden="true">↓</span></a></div>
-  <p class="publication-status-note">Titles follow the latest manuscript versions; statuses reflect current author-reported submission progress. Under Review and With Editor indicate ongoing review or editorial assessment.</p>
+  <div class="publication-summary"><a href="#published"><strong>{{ published_only.size }}</strong> Published</a><a href="#published"><strong>{{ accepted.size }}</strong> Accepted</a><a href="#submitted"><strong>{{ submitted.size }}</strong> Submitted</a><a href="#working">Work in progress <span aria-hidden="true">↓</span></a></div>
+  <p class="publication-status-note">Titles and statuses follow the latest author-provided manuscript information. Reviews Completed and Minor Revision Resubmitted indicate submission progress, not acceptance. arXiv links identify publicly available preprints.</p>
 </section>
 
 <div class="research-section-heading" id="published"><div><p class="research-eyebrow">01 / Published &amp; accepted work</p><h2>Journal publications &amp; accepted papers</h2></div></div>

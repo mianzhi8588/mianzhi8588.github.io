@@ -1,5 +1,5 @@
 ---
-title: "RoboPhys: From Digital Correctness to Physical Correctness in LLM-Generated Robot Programs"
+title: "RoboPhys: Beyond Outcomes, Toward Physical Correct Execution of LLM-Generated Robotic Programs"
 collection: publications
 category: "underreview"
 permalink: /publication/2026-llm-robot-code-safety
@@ -7,7 +7,7 @@ excerpt: "Execution-level evaluation, failure analysis, and repair validation fo
 date: 2026-06-01
 venue: "International Conference on Learning Representations (ICLR 2027)"
 authorship: "First author"
-citation: "Wang, H., and Chen, S.* RoboPhys: From Digital Correctness to Physical Correctness in LLM-Generated Robot Programs. International Conference on Learning Representations (ICLR 2027), under review."
+citation: "Wang, H., and Chen, S.* RoboPhys: Beyond Outcomes, Toward Physical Correct Execution of LLM-Generated Robotic Programs. International Conference on Learning Representations (ICLR 2027), under review."
 authors_display: "Wang, H., and Chen, S.*"
 venue_short: "ICLR 2027"
 cv_order: 3

@@ -7,15 +7,15 @@ excerpt: "Condition-aware learning of a fault-semantic core, tested through oper
 date: 2026-05-21
 venue: "Expert Systems with Applications (ESWA)"
 paperurl: ""
-citation: "Wang, H., Liu, J., Hu, L., Feng, G., Chen, G., and Tang, G.* Temperature-Conditioned Semantic–Residual Recomposition for Machinery Fault Diagnosis under Nonstationary Working Conditions. Expert Systems with Applications (ESWA), under review."
+citation: "Wang, H., Liu, J., Hu, L., Feng, G., Chen, G., and Tang, G.* Temperature-Conditioned Semantic–Residual Recomposition for Machinery Fault Diagnosis under Nonstationary Working Conditions. Expert Systems with Applications (ESWA), reviews completed."
 authors_display: "Wang, H., Liu, J., Hu, L., Feng, G., Chen, G., and Tang, G.*"
 venue_short: "ESWA"
 cv_order: 6
 project_url: "/portfolio/2026-fault-semantic-core"
-status_label: "Under Review"
+status_label: "Reviews Completed"
 ---
 
-Submitted to **Expert Systems with Applications (ESWA)** · **Under Review**.
+Submitted to **Expert Systems with Applications (ESWA)** · **Reviews Completed**.
 
 ## Research question
 
