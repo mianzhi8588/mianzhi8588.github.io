@@ -67,6 +67,8 @@ The study combines controlled data collection, simulation, and external datasets
 
 ## Related manuscript
 
+[arXiv:2611.36613 · Preprint](https://arxiv.org/abs/2611.36613). The Measurement submission remains under review.
+
 [Structural recovery of multiaxis inertial signals during short-term saturation]({{ '/publication/2026-inertial-perception-recovery-overrange-conditions' | relative_url }}) — Measurement · Under Review.
 
 ## Further development

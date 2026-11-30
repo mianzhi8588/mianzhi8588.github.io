@@ -7,8 +7,10 @@ excerpt: "Recovering short-term saturated inertial signals using complementary i
 date: 2026-05-31
 venue: "Measurement"
 paperurl: ""
-citation: "Wang, H., Yi, J., Zhang, J., Gong, J.*, et al. Structural recovery of multiaxis inertial signals during short-term saturation. Measurement, under review."
-authors_display: "Wang, H., Yi, J., Zhang, J., Gong, J.*, et al."
+citation: "Wang, H., Yi, J., Zhang, J., and Gong, J.* Structural recovery of multiaxis inertial signals during short-term saturation. Measurement, under review. arXiv:2611.36613."
+authors_display: "Wang, H., Yi, J., Zhang, J., and Gong, J.*"
+arxiv_url: "https://arxiv.org/abs/2611.36613"
+arxiv_id: "2611.36613"
 venue_short: "Measurement"
 cv_order: 5
 project_url: "/portfolio/2025-inertial-perception-overrange-recovery"

@@ -36,6 +36,7 @@ layout: default
         
         {% if page.collection == 'publications' %}
           <div class="paper-detail-meta">
+            {% include arxiv-link.html paper=page %}
             <span class="publication-badge publication-badge--{{ page.status_label | slugify }}">{{ page.status_label | default: 'Published' }}</span>
             <p>{{ page.venue }}{% if page.category == 'published' %} · {{ page.date | date: '%Y' }}{% endif %}</p>
             {% if page.authors_display %}<p class="publication-authors">{{ page.authors_display | replace: 'Wang, H.', '<strong>Wang, H.</strong>' | replace: 'Haoyang W,', '<strong>Haoyang W</strong>,' | replace: 'Haoyang Wang', '<strong>Haoyang Wang</strong>' }}</p>{% endif %}

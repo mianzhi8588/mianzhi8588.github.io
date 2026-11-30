@@ -56,4 +56,6 @@ Collaborative research with Dr. Lingfeng Tao, Kennesaw State University. The stu
 
 ## Related submission
 
+[Task2Hand · arXiv:2611.27967 (preprint)](https://arxiv.org/abs/2611.27967). The ICRA 2027 submission remains under review.
+
 [Manuscript details]({{ '/publication/2026-llm-assisted-dexterous-hand-robot-learning' | relative_url }}) — ICRA 2027 · Under Review.
