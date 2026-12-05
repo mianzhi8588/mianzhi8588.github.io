@@ -7,15 +7,17 @@ excerpt: "Studying whether contact behavior on familiar tasks can help select ha
 date: 2026-11-25
 venue: "Robotics: Science and Systems (RSS 2027)"
 authorship: "First author"
-citation: "Haoyang Wang, Xinmin Fang, Zhengxiong Li, Ying Wang, and Linfeng Tao. Which Dexterous Hand Will Learn the Next Skill? Robotics: Science and Systems (RSS 2027), under review."
-authors_display: "Haoyang Wang, Xinmin Fang, Zhengxiong Li, Ying Wang, and Linfeng Tao"
+citation: "Haoyang Wang, Arian Wu Pereda, Jian Song, Zhengxiong Li, Ying Wang, and Lingfeng Tao. Which Dexterous Hand Will Learn the Next Skill? Robotics: Science and Systems (RSS 2027), under review."
+authors_display: "Haoyang Wang, Arian Wu Pereda, Jian Song, Zhengxiong Li, Ying Wang, and Lingfeng Tao"
 venue_short: "RSS 2027"
 cv_order: 3.5
 project_url: "/portfolio/2026-dexterous-hand-next-skill"
 status_label: "Under Review"
 ---
 
-**Authors:** Haoyang Wang, Xinmin Fang, Zhengxiong Li, Ying Wang, and Linfeng Tao.
+**Authors:** Haoyang Wang, Arian Wu Pereda, Jian Song, Zhengxiong Li, Ying Wang, and Lingfeng Tao.
+
+[OpenReview submission](https://openreview.net/forum?id=w5nWYEpvlN) · [Paper PDF](https://openreview.net/pdf?id=w5nWYEpvlN)
 
 Submitted to **Robotics: Science and Systems (RSS 2027)** · **Under Review**.
 

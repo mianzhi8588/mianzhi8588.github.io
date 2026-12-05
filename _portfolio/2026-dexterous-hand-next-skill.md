@@ -11,7 +11,9 @@ research_stage: current
 research_order: 1.5
 ---
 
-**Authors:** Haoyang Wang, Xinmin Fang, Zhengxiong Li, Ying Wang, and Linfeng Tao.
+**Authors:** Haoyang Wang, Arian Wu Pereda, Jian Song, Zhengxiong Li, Ying Wang, and Lingfeng Tao.
+
+[OpenReview submission](https://openreview.net/forum?id=w5nWYEpvlN) · [Paper PDF](https://openreview.net/pdf?id=w5nWYEpvlN)
 
 ## Research question
 
