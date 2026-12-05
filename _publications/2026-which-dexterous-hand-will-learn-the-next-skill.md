@@ -17,7 +17,7 @@ status_label: "Under Review"
 
 **Authors:** Haoyang Wang, Arian Wu Pereda, Jian Song, Zhengxiong Li, Ying Wang, and Lingfeng Tao.
 
-[OpenReview submission](https://openreview.net/forum?id=w5nWYEpvlN) · [Paper PDF](https://openreview.net/pdf?id=w5nWYEpvlN)
+[OpenReview submission](https://openreview.net/forum?id=w5nWYEpvlN)
 
 Submitted to **Robotics: Science and Systems (RSS 2027)** · **Under Review**.
 
