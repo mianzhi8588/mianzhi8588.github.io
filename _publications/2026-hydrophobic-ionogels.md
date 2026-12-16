@@ -1,19 +1,20 @@
 ---
 title: "Microphase-Separated Hydrophobic Ionogels with Robust Underwater Adhesion for Strain and Aqueous Environmental Sensing"
 collection: publications
-category: "underreview"
+category: "published"
 permalink: /publication/2026-hydrophobic-ionogels
 excerpt: "A flexible ionogel that adheres underwater and tracks strain, with demonstrations in wearable and plant-mounted sensing."
+date: 2026-12-05
 venue: "Chemosensors"
-paperurl: ""
-citation: "Meixuan Peng, Ya Jiang, Zaixu An, Xin Zhao, Boxuan Tian, Haoyang Wang, Xiaoyuan Zhang*, Zhichao Wang*, and Zhiqiang Su*. Microphase-Separated Hydrophobic Ionogels with Robust Underwater Adhesion for Strain and Aqueous Environmental Sensing. Chemosensors, minor revision resubmitted."
+paperurl: "https://doi.org/10.3390/chemosensors14120273"
+citation: "Meixuan Peng, Ya Jiang, Zaixu An, Xin Zhao, Boxuan Tian, Haoyang Wang, Xiaoyuan Zhang*, Zhichao Wang*, and Zhiqiang Su*. Microphase-Separated Hydrophobic Ionogels with Robust Underwater Adhesion for Strain and Aqueous Environmental Sensing. Chemosensors, 14(12), 273, 2026. DOI: 10.3390/chemosensors14120273."
 authors_display: "Meixuan Peng, Ya Jiang, Zaixu An, Xin Zhao, Boxuan Tian, Haoyang Wang, Xiaoyuan Zhang*, Zhichao Wang*, and Zhiqiang Su*"
 venue_short: "Chemosensors"
 cv_order: 8
-status_label: "Minor Revision Resubmitted"
+status_label: "Published"
 ---
 
-Submitted to **Chemosensors** · **Minor Revision Resubmitted**.
+Published in **Chemosensors**, 14(12), 273 (2026). DOI: [10.3390/chemosensors14120273](https://doi.org/10.3390/chemosensors14120273).
 
 ## Research question
 
