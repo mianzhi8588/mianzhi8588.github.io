@@ -5,7 +5,7 @@ collection: portfolio
 permalink: /portfolio/2026-llm-robot-code-safety
 excerpt: "Evaluating the gap between task completion and physically correct execution, and using execution evidence to guide repair."
 date: 2026-06-01
-status: "ICLR 2027 · Under Review"
+status: "ICLR 2027 · Manuscript in Revision"
 research_area: "Robot Safety · LLM Agents"
 research_stage: current
 research_order: 1
@@ -56,4 +56,4 @@ Collaborative research with Dr. Simin Chen, George Mason University. The study i
 
 ## Related submission
 
-[Manuscript details]({{ '/publication/2026-llm-robot-code-safety' | relative_url }}) — ICLR 2027 · Under Review.
+[Manuscript details]({{ '/publication/2026-llm-robot-code-safety' | relative_url }}) — ICLR 2027 · Manuscript in Revision.

@@ -161,7 +161,7 @@ a.research-button { border-radius: 6px; padding: 0.75rem 1.05rem; font-size: 0.7
 .publication-badge--published, .publication-badge--accepted, .publication-badge--accepted-for-publication { --badge-ink: #226252; --badge-bg: #e6f0e8; }
 .publication-badge--under-review { --badge-ink: #355a81; --badge-bg: #e9eff7; }
 .publication-badge--with-editor { --badge-ink: #59577f; --badge-bg: #eeedf5; }
-.publication-badge--revised-and-resubmitted, .publication-badge--minor-revision-resubmitted, .publication-badge--reviews-completed { --badge-ink: #805a21; --badge-bg: #f7ecd9; }
+.publication-badge--revised-and-resubmitted, .publication-badge--minor-revision-resubmitted, .publication-badge--reviews-completed, .publication-badge--manuscript-in-revision { --badge-ink: #805a21; --badge-bg: #f7ecd9; }
 .publication-badge--working-paper { --badge-ink: #626965; --badge-bg: #edefe9; }
 .paper-detail-meta { padding: 1.1rem 0; margin-bottom: 1rem; border-bottom: 1px solid var(--research-line); }
 .paper-detail-meta > p { font-size: 0.86rem; color: var(--research-muted); line-height: 1.8; margin: 0.6rem 0 0; }
@@ -238,7 +238,7 @@ html[data-theme="dark"] {
   .publication-badge--published, .publication-badge--accepted, .publication-badge--accepted-for-publication { --badge-ink: #b4e3c7; --badge-bg: #244436; }
   .publication-badge--under-review { --badge-ink: #bfd4f0; --badge-bg: #2b3d53; }
   .publication-badge--with-editor { --badge-ink: #d0cbee; --badge-bg: #393650; }
-  .publication-badge--revised-and-resubmitted, .publication-badge--minor-revision-resubmitted, .publication-badge--reviews-completed { --badge-ink: #efd2a3; --badge-bg: #493b28; }
+  .publication-badge--revised-and-resubmitted, .publication-badge--minor-revision-resubmitted, .publication-badge--reviews-completed, .publication-badge--manuscript-in-revision { --badge-ink: #efd2a3; --badge-bg: #493b28; }
   .publication-badge--working-paper { --badge-ink: #c4cec8; --badge-bg: #334039; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
